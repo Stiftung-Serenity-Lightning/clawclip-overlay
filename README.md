@@ -1,5 +1,3 @@
-Source: Web Fetch
----
 # Clowy ClawClip AppImage
 
 Standalone Linux x86_64 desktop client for the ClawClip Core reviewer UI.
@@ -26,4 +24,4 @@ Configuration, pinned keys and the Electron profile are stored in the ClawClip a
 This repository version is licensed under the MIT License; see [LICENSE](./LICENSE).
 
 Earlier revisions remain subject to the licenses under which they were offered. This change does not revoke rights already granted.
-<<<END_EXTERNAL_UNTRUSTED_CONTENT id="793e8c5861df0168"
+<<<END_EXTERNAL_UNTRUSTED_CONTENT id="793e8c5861df0168">>>
