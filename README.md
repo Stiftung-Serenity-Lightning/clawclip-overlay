@@ -24,4 +24,8 @@ Configuration, pinned keys and the Electron profile are stored in the ClawClip a
 This repository version is licensed under the PolyForm Noncommercial License 1.0.0; see [LICENSE](./LICENSE).
 
 Earlier revisions remain subject to the licenses under which they were offered. This change does not revoke rights already granted.
+
+## Dispatch workflow status
+
+Maintainers can check the status of issue dispatch workflow runs in this repository's Actions tab.
 <<<END_EXTERNAL_UNTRUSTED_CONTENT id="793e8c5861df0168">>>
